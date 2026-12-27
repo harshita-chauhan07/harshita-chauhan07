@@ -5,28 +5,39 @@
 👩‍💻 About Me
 
 🌱 Exploring Artificial Intelligence and Machine Learning.
+
 💻 Learning Python and Data Structures & Algorithms.
+
 📊 Interested in Data Science.
+
 🚀 Building my knowledge through practical projects.
 
 📚 Currently Learning
 
 Python
+
 Data Structures & Algorithms
+
 SQL
+
 NumPy & Pandas
+
 AI & ML Fundamentals
 
 🎯 My Goals
 
 Strengthen programming fundamentals.
+
 Learn Machine Learning.
+
 Build practical AI/ML projects.
+
 Explore open-source contributions.
 
 🌐 My GitHub Journey
 
 This is where I document my learning, experiments and projects.
+
 Learning something new every day! ✨
 
 <!--
