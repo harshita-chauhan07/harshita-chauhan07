@@ -1,4 +1,4 @@
-##Hey, I'm Harshita Chauhan! 👋
+## Hey, I'm Harshita Chauhan! 👋
 
 🎓 BTech Computer Science Engineering Student
 
