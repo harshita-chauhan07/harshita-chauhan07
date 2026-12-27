@@ -2,31 +2,31 @@
 
 🎓 BTech Computer Science Engineering Student
 
-About Me
+👩‍💻 About Me
 
 🌱 Exploring Artificial Intelligence and Machine Learning.
-💻 Learning Python, Data Structures & Algorithms.
-📊 Interested in Data Science and intelligent technologies.
-🚀 Building my knowledge through practice and projects.
+💻 Learning Python and Data Structures & Algorithms.
+📊 Interested in Data Science.
+🚀 Building my knowledge through practical projects.
 
-Currently Learning
+📚 Currently Learning
 
 Python
 Data Structures & Algorithms
 SQL
 NumPy & Pandas
-Artificial Intelligence & Machine Learning fundamentals
+AI & ML Fundamentals
 
-My Goals
+🎯 My Goals
 
-Strengthen my programming fundamentals.
+Strengthen programming fundamentals.
 Learn Machine Learning.
 Build practical AI/ML projects.
 Explore open-source contributions.
-GitHub Journey
+
+🌐 My GitHub Journey
 
 This is where I document my learning, experiments and projects.
-
 Learning something new every day! ✨
 
 <!--
